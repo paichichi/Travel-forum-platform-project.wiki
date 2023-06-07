@@ -1,0 +1,29 @@
+# Final meeting check list:
+
+- Bug fixes for planner (Neil & Leo)✅
+- Test cases✅
+- Planner (Neil & Leo)✅
+- Authentication (Hongda)✅
+- Wiki (Jason)✅
+- Authentication ✅
+- Design ✅
+- Forum ✅
+- Planner ✅
+- Meeting minutes for today✅
+- Clean codes (Friday 8pm during the meeting)✅
+- Remove comments (unnecessary code)✅
+- Remove console.logs✅
+- Code formatting✅
+- Readme (Jason)✅
+- Contribution - update it during the meeting✅
+- Make public workspace for postman and put it in readme ✅
+- Write instruction about .env ✅
+- Information about API backup key  ✅
+- UI clean ups (Everyone do their part)✅
+- Sign out (Neil, Hongda) ✅
+- Login (Neil, Hongda)✅
+- Profile (Neil, Hongda)✅
+- Search bar in Home page (Daniel)✅
+- Overwrite main with test branch ✅
+- Merging everything to test (resolving conflicts) ✅
+- Check against brief ✅
